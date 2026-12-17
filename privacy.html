@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | My Health Sync</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #2dd4bf;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 32px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    h2 { font-size: 1.1rem; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 1.4em; }
+    a { color: var(--accent); }
+    code { word-break: break-all; font-size: 0.92em; }
+    footer { margin-top: 32px; font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーポリシー（My Health Sync）</h1>
+    <p>最終更新日: 2026年12月17日</p>
+    <p>
+      本プライバシーポリシーは、個人利用ツール <strong>My Health Sync</strong>（以下「本ツール」）における
+      Google ユーザーデータの取り扱いについて定めるものです。
+    </p>
+
+    <h2>1. 取得するデータ</h2>
+    <p>本ツールは、Google OAuth 2.0 による利用者本人の明示的な同意に基づき、以下の読み取り専用スコープのデータにアクセスします。</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/googlehealth.activity_and_fitness.readonly</code>（歩数等の活動量データ）</li>
+      <li><code>https://www.googleapis.com/auth/googlehealth.sleep.readonly</code>（睡眠セッション・時間等のデータ）</li>
+      <li><code>https://www.googleapis.com/auth/googlehealth.health_metrics_and_measurements.readonly</code>（心拍数等のバイタルデータ）</li>
+    </ul>
+
+    <h2>2. 利用目的</h2>
+    <p>取得したデータは、利用者本人の日々の体調管理・生活リズムの把握およびローカル環境での記録整理のみに使用します。</p>
+
+    <h2>3. データの保存と管理</h2>
+    <ul>
+      <li>取得したデータおよび OAuth 認証トークンは、利用者本人のローカル PC 内にのみ保存されます。</li>
+      <li>外部サーバーへの送信・保管、広告配信への利用、機械学習モデルの学習への利用は一切行いません。</li>
+    </ul>
+
+    <h2>4. 第三者への共有・提供</h2>
+    <p>取得した Google ユーザーデータを第三者に共有・開示・販売することはありません。</p>
+
+    <h2>5. Google API ユーザーデータポリシーへの準拠</h2>
+    <p>
+      本ツールによる Google API から取得した情報の利用および転送は、
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>
+      （Limited Use 要件を含む）に準拠します。
+    </p>
+
+    <h2>6. アクセス権の取り消しおよびデータ削除</h2>
+    <ul>
+      <li>Google アカウントの「サードパーティ製のアプリとサービス」設定から、いつでも本ツールのアクセス権を取り消すことができます。</li>
+      <li>ローカル PC 内に保存された認証トークンファイルおよび取得データファイルを削除することで、保存済みデータを完全に消去できます。</li>
+    </ul>
+
+    <h2>7. お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、以下までご連絡ください。</p>
+    <p>メール: <a href="mailto:gorogoro56@gmail.com">gorogoro56@gmail.com</a></p>
+
+    <footer>
+      <a href="./index.html">← My Health Sync トップへ戻る</a>
+    </footer>
+  </main>
+</body>
+</html>
