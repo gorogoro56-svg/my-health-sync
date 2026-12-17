@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Health Sync</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #2dd4bf;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 32px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { font-size: 1.15rem; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 1.4em; }
+    a { color: var(--accent); }
+    .subtitle { color: var(--muted); margin-top: -8px; }
+    footer { margin-top: 32px; font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My Health Sync</h1>
+    <p class="subtitle">個人利用専用の Google Health API データ取得ツール</p>
+
+    <p>
+      <strong>My Health Sync</strong> は、開発者本人の健康データ（歩数・睡眠・心拍数）を
+      Google Health API（読み取り専用）経由で自身のローカル PC に取得・整理するための個人利用ツールです。
+      一般向けの外部サービスではありません。
+    </p>
+
+    <h2>主な機能</h2>
+    <ul>
+      <li>Google Health API（v4）から歩数・睡眠・心拍数を読み取り専用で取得</li>
+      <li>ローカル PC 上での日次サマリー作成と自己管理用ログへの転記</li>
+      <li>取得データの外部サーバーへの送信・共有は一切行いません</li>
+    </ul>
+
+    <h2>利用するスコープ（読み取り専用）</h2>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/googlehealth.activity_and_fitness.readonly</code></li>
+      <li><code>https://www.googleapis.com/auth/googlehealth.sleep.readonly</code></li>
+      <li><code>https://www.googleapis.com/auth/googlehealth.health_metrics_and_measurements.readonly</code></li>
+    </ul>
+
+    <h2>関連情報・お問い合わせ</h2>
+    <ul>
+      <li><a href="./privacy.html">プライバシーポリシー</a></li>
+      <li>お問い合わせ: <a href="mailto:gorogoro56@gmail.com">gorogoro56@gmail.com</a></li>
+    </ul>
+
+    <footer>
+      最終更新日: 2026年12月17日
+    </footer>
+  </main>
+</body>
+</html>
